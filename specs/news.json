@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-01-myths-dragon-simpsons-venom-darth-vader-bounty",
+    "type": "spec_added",
+    "title": "New coins: Chinese Myths Dragon, Simpsons, Venom, Darth Vader and Cook Islands Bounty",
+    "body": "Added five requested 1 oz silver coins: the Perth Mint's Chinese Myths and Legends Dragon (.9999 fine), The Simpsons: The Simpson Family and the Marvel Series Venom from Tuvalu (both Perth Mint, .9999 fine), the Niue Star Wars Darth Vader from the New Zealand Mint (.999 fine) and the Cook Islands Bounty (.9999 fine). Open Add Holding → Silver → Coin to find them.",
+    "createdAt": "2026-12-01T12:00:00Z",
+    "holdingType": "coin",
+    "requestIds": ["59aa1b1d-dbca-4866-afd5-cd630e626705", "32a1f6af-33df-493e-8fd4-7db772e47220"]
+  },
+  {
     "id": "2026-11-25-lion-eagle-merlin-germania-ogussa-metalor",
     "type": "spec_added",
     "title": "New: Lion and the Eagle, Merlin, Germania Allegories & Valkyries, Ögussa and Metalor silver bars",
