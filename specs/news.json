@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-14-gold-button-bar",
+    "type": "spec_added",
+    "title": "New bar: Perth Mint Gold Button",
+    "body": "Added the Perth Mint Gold Button — a hand-poured cast gold button (.9999 fine) bearing the historic Perth Mint swan logo. Available in 1/2 oz and 1 oz. Open Add Holding → Gold → Bar to find them.",
+    "createdAt": "2026-12-14T12:00:00Z",
+    "holdingType": "bar",
+    "requestIds": ["4fb5f381-b1e3-446a-9f59-6991bfa06c49"]
+  },
+  {
     "id": "2026-12-01-myths-dragon-simpsons-venom-darth-vader-bounty",
     "type": "spec_added",
     "title": "New coins: Chinese Myths Dragon, Simpsons, Venom, Darth Vader and Cook Islands Bounty",
