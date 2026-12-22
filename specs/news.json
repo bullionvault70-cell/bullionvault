@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-22-perth-silver-10oz-hafner-gold",
+    "type": "spec_added",
+    "title": "New bars: Perth Mint 10 oz silver and C.Hafner gold",
+    "body": "Added the Perth Mint 10 oz cast silver bar (.9999 fine) to the Perth Mint silver range and the C.Hafner gold range from Pforzheim (.9999 fine): minted bars from 1 g to 100 g and cast bars from 1 oz to 1 kg. Open Add Holding → Silver or Gold → Bar to find them.",
+    "createdAt": "2026-12-22T12:00:00Z",
+    "holdingType": "bar",
+    "requestIds": ["7eaec3e8-ca76-4907-b1b6-59d913247d2b", "8dfbc684-f325-4236-a3a2-4a6e29dadb49"]
+  },
+  {
     "id": "2026-12-14-gold-button-bar",
     "type": "spec_added",
     "title": "New bar: Perth Mint Gold Button",
